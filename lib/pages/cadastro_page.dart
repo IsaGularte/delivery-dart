@@ -1,5 +1,3 @@
-// lib/pages/cadastro_page.dart
-
 import 'package:flutter/material.dart';
 
 class CadastroPage extends StatelessWidget {

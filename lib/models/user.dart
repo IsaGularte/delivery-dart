@@ -1,7 +1,4 @@
-// lib/models/user.dart
-
 class User {
-  // CORREÇÃO: Mudamos de 'int' para 'String'
   final String id;
   final String name;
   final String email;

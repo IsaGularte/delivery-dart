@@ -1,5 +1,3 @@
-// lib/pages/restaurants_page.dart
-
 import 'package:flutter/material.dart';
 import 'package:pizzaria/api/api_service.dart';
 import 'package:pizzaria/models/restaurant.dart';
@@ -28,8 +26,14 @@ class _RestaurantsPageState extends State<RestaurantsPage> {
         title: const Text("Romano's Pizzaria"),
         actions: [
           IconButton(
+            icon: const Icon(Icons.search),
+            onPressed: () {
+              // Navega para a nova rota '/search' que vamos criar
+              Navigator.pushNamed(context, '/search');
+            },
+          ),
+          IconButton(
             icon: const Icon(Icons.person_outline),
-            // CORREÇÃO: Passamos o ID "1" como String para a página de perfil
             onPressed: () => Navigator.pushNamed(context, '/profile', arguments: "1"),
           ),
         ],
@@ -55,7 +59,6 @@ class _RestaurantsPageState extends State<RestaurantsPage> {
                 margin: const EdgeInsets.symmetric(vertical: 8.0),
                 child: InkWell(
                   onTap: () {
-                    // Nenhuma correção necessária aqui, pois restaurant.id já é uma String.
                     Navigator.pushNamed(
                       context,
                       '/restaurant_detail',

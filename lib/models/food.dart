@@ -1,13 +1,9 @@
-// lib/models/food.dart
-
 class Food {
-  // CORREÇÃO: Mudamos de 'int' para 'String'
   final String id;
   final String name;
   final String image;
   final String description;
   final double price;
-  // CORREÇÃO: O ID do restaurante também é uma String
   final String restaurantId;
 
   Food({

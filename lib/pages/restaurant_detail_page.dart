@@ -1,5 +1,3 @@
-// lib/pages/restaurant_detail_page.dart
-
 import 'package:flutter/material.dart';
 import 'package:pizzaria/api/api_service.dart';
 import 'package:pizzaria/models/food.dart';
@@ -14,7 +12,6 @@ class RestaurantDetailPage extends StatefulWidget {
 
 class _RestaurantDetailPageState extends State<RestaurantDetailPage> {
   late Future<Restaurant> futureRestaurant;
-  // CORREÇÃO: Criamos um novo Future para buscar as comidas deste restaurante
   late Future<List<Food>> futureFoods;
   final ApiService apiService = ApiService();
   late String restaurantId;
@@ -22,7 +19,6 @@ class _RestaurantDetailPageState extends State<RestaurantDetailPage> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    // CORREÇÃO: Recebemos o ID como String
     restaurantId = ModalRoute.of(context)!.settings.arguments as String;
     
     // Iniciamos as duas chamadas à API
@@ -113,7 +109,7 @@ class _RestaurantDetailPageState extends State<RestaurantDetailPage> {
                             Navigator.pushNamed(
                               context,
                               '/food_detail',
-                              arguments: food.id, // food.id já é String
+                              arguments: food.id,
                             );
                           },
                         );

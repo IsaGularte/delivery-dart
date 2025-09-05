@@ -1,5 +1,3 @@
-// lib/pages/profile_page.dart
-
 import 'package:flutter/material.dart';
 import 'package:pizzaria/api/api_service.dart';
 import 'package:pizzaria/models/user.dart';
@@ -73,20 +71,6 @@ class _ProfilePageState extends State<ProfilePage> {
                     style: TextStyle(fontSize: 18, color: Colors.grey.shade600),
                   ),
                   const SizedBox(height: 40),
-                  ElevatedButton(
-                    onPressed: () {
-                      // Lógica para editar perfil (futura implementação)
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(content: Text('Funcionalidade ainda não implementada.')),
-                      );
-                    },
-                    child: const Text("Editar Perfil"),
-                  ),
-                  const SizedBox(height: 16),
-
-                  // ==================================================
-                  // NOVO BOTÃO DE LOGOUT
-                  // ==================================================
                   ElevatedButton.icon(
                     icon: const Icon(Icons.logout),
                     label: const Text("Sair (Logout)"),

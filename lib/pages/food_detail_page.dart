@@ -1,5 +1,3 @@
-// lib/pages/food_detail_page.dart
-
 import 'package:flutter/material.dart';
 import 'package:pizzaria/api/api_service.dart';
 import 'package:pizzaria/models/food.dart';

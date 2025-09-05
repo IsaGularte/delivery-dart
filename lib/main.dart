@@ -7,6 +7,7 @@ import 'package:pizzaria/pages/login_page.dart';
 import 'package:pizzaria/pages/profile_page.dart';
 import 'package:pizzaria/pages/restaurant_detail_page.dart';
 import 'package:pizzaria/pages/restaurants_page.dart';
+import 'package:pizzaria/pages/search_page.dart'; 
 import 'package:pizzaria/utils/app_theme.dart';
 
 void main() {
@@ -31,6 +32,8 @@ class MyApp extends StatelessWidget {
         // Novas rotas de autenticação
         '/login': (context) => const LoginPage(),
         '/cadastro': (context) => const CadastroPage(),
+        '/search': (context) => const SearchPage(),
+
         // Rotas existentes
         '/restaurant_detail': (context) => const RestaurantDetailPage(),
         '/food_detail': (context) => const FoodDetailPage(),

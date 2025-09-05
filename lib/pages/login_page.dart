@@ -1,5 +1,3 @@
-// lib/pages/login_page.dart
-
 import 'package:flutter/material.dart';
 import 'package:pizzaria/api/api_service.dart';
 
@@ -41,12 +39,9 @@ class _LoginPageState extends State<LoginPage> {
         _emailController.text,
         _senhaController.text,
       );
-
-      // CORREÇÃO: Verificamos se o widget ainda está "montado" ANTES de usar o context.
       if (!mounted) return;
 
       if (user != null) {
-        // Sucesso! Navega para a tela principal.
         Navigator.of(context).pushReplacementNamed('/');
       } else {
         // Credenciais inválidas
@@ -66,8 +61,6 @@ class _LoginPageState extends State<LoginPage> {
         ),
       );
     } finally {
-      // A verificação aqui já estava correta, garantindo que o estado não seja
-      // alterado em um widget que não existe mais.
       if (mounted) {
         setState(() {
           _isLoading = false;

@@ -1,9 +1,3 @@
-// lib/api/api_service.dart
-
-// ===================================================================
-// 1. IMPORTS: Estas linhas são essenciais. Elas dizem ao arquivo
-// onde encontrar as definições de 'http', 'jsonDecode', 'Restaurant', etc.
-// ===================================================================
 import 'dart:convert';
 import 'dart:developer' as developer; // Para depuração
 import 'package:http/http.dart' as http;
@@ -11,9 +5,6 @@ import 'package:pizzaria/models/restaurant.dart';
 import 'package:pizzaria/models/user.dart';
 import 'package:pizzaria/models/food.dart';
 
-// ===================================================================
-// 2. DEFINIÇÃO DA CLASSE: Todo o código deve estar dentro desta classe.
-// ===================================================================
 class ApiService {
   // A variável _baseUrl precisa estar aqui, como um membro da classe.
   final String _baseUrl = "https://apifakedelivery.vercel.app";
